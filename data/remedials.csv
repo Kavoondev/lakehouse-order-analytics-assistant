@@ -1,0 +1,6 @@
+remedial_id,order_number,created_date,reason,status,priority
+REM-9001,ORD-1003,2026-05-11,Late delivery,Open,High
+REM-9002,ORD-1006,2026-05-19,Damaged item,Open,Medium
+REM-9003,ORD-1001,2026-05-07,Missing accessory,Closed,Low
+REM-9004,ORD-1010,2026-05-28,Carrier delay,Open,High
+REM-9005,ORD-1005,2026-05-17,Incorrect quantity,Closed,Medium

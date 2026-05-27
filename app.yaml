@@ -1,0 +1,8 @@
+command: ['streamlit', 'run', 'app.py']
+env:
+  - name: 'STREAMLIT_GATHER_USAGE_STATS'
+    value: 'false'
+  - name: 'DATABRICKS_MODEL'
+    value: 'databricks-gpt-oss-20b'
+  - name: 'DATABRICKS_MAX_TOKENS'
+    value: '700'

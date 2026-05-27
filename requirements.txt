@@ -1,0 +1,3 @@
+streamlit
+pandas
+databricks-sdk[openai]>=0.76.0

@@ -1,0 +1,9 @@
+shipment_id,order_number,shipment_date,carrier,delivery_status,expected_delivery_date,actual_delivery_date
+SHP-5001,ORD-1001,2026-05-03,DHL,Delivered,2026-05-06,2026-05-05
+SHP-5002,ORD-1002,2026-05-05,DPD,In Transit,2026-05-09,
+SHP-5003,ORD-1003,2026-05-06,DHL,Delayed,2026-05-10,
+SHP-5004,ORD-1005,2026-05-13,Evri,Delivered,2026-05-16,2026-05-16
+SHP-5005,ORD-1006,2026-05-15,DPD,Exception,2026-05-19,
+SHP-5006,ORD-1008,2026-05-21,DHL,Delivered,2026-05-24,2026-05-23
+SHP-5007,ORD-1009,2026-05-22,DPD,In Transit,2026-05-27,
+SHP-5008,ORD-1010,2026-05-25,Evri,Delayed,2026-05-28,

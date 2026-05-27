@@ -1,0 +1,63 @@
+{
+  "orders": {
+    "description": "Order header table with one row per customer order.",
+    "columns": {
+      "order_number": "Unique order identifier, for example ORD-1001.",
+      "customer_id": "Customer identifier linked to customers.customer_id.",
+      "order_date": "Date when the order was created.",
+      "region": "Commercial region: North, South, East, West.",
+      "status": "Current business status of the order.",
+      "total_amount": "Total order amount in GBP."
+    }
+  },
+  "customers": {
+    "description": "Customer master data.",
+    "columns": {
+      "customer_id": "Unique customer identifier.",
+      "customer_name": "Customer display name.",
+      "segment": "Customer segment: Retail or Trade.",
+      "region": "Customer home region."
+    }
+  },
+  "order_lines": {
+    "description": "Order line items with SKU-level detail.",
+    "columns": {
+      "order_number": "Foreign key to orders.order_number.",
+      "sku": "Product identifier linked to products.sku.",
+      "quantity": "Ordered quantity.",
+      "unit_price": "Unit price in GBP."
+    }
+  },
+  "products": {
+    "description": "Product reference table.",
+    "columns": {
+      "sku": "Unique product SKU.",
+      "product_name": "Product display name.",
+      "category": "Business product category.",
+      "unit_price": "Reference unit price in GBP."
+    }
+  },
+  "shipments": {
+    "description": "Shipment records linked to orders.",
+    "columns": {
+      "shipment_id": "Unique shipment identifier.",
+      "order_number": "Foreign key to orders.order_number.",
+      "shipment_date": "Date when shipment was created.",
+      "carrier": "Carrier name.",
+      "delivery_status": "Shipment delivery status.",
+      "expected_delivery_date": "Expected delivery date.",
+      "actual_delivery_date": "Actual delivery date if delivered."
+    }
+  },
+  "remedials": {
+    "description": "Customer issue/remedial records linked to orders.",
+    "columns": {
+      "remedial_id": "Unique remedial identifier.",
+      "order_number": "Foreign key to orders.order_number.",
+      "created_date": "Date when the remedial case was created.",
+      "reason": "Reason for the remedial case.",
+      "status": "Open or Closed.",
+      "priority": "Low, Medium, or High priority."
+    }
+  }
+}

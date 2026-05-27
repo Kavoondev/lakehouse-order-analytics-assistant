@@ -1,0 +1,11 @@
+order_number,customer_id,order_date,region,status,total_amount
+ORD-1001,C001,2026-05-02,North,Delivered,1249.50
+ORD-1002,C002,2026-05-04,South,In Transit,329.99
+ORD-1003,C003,2026-05-05,West,Delayed,899.00
+ORD-1004,C004,2026-05-08,North,Processing,189.95
+ORD-1005,C005,2026-05-12,East,Delivered,2450.00
+ORD-1006,C006,2026-05-14,South,Remedial Open,640.25
+ORD-1007,C001,2026-05-17,West,Cancelled,75.00
+ORD-1008,C007,2026-05-20,East,Delivered,154.49
+ORD-1009,C008,2026-05-21,North,In Transit,1020.00
+ORD-1010,C009,2026-05-24,South,Delayed,560.75
